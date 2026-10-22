@@ -1,0 +1,11 @@
+{
+  "botName": "ihavenoname",
+  "prefix": "/",
+  "cookies": "dbln=%7B%2261560184332087%22%3A%22gVzMTbOb%22%7D; datr=NtLZamE1UDPyaSldCtKIxdoj; sb=NtLZaiPDZxUjoyttu9tAQmTs; c_user=61560184332087; xs=3%3AZ8jQ2_3d8B-c0g%3A2%3A1792660055%3A-1%3A-1; locale=vi_VN; pas=61560184332087%3A5Zn85lawf0; vpd=v1%3B752x423x1.7000000476837158; ps_l=1; ps_n=1; fr=00J6VfpSk8K9Epxzc.AWdIHM9WVMibuA6Xn21ZJs1w9xV_2I8LDGOXMUNv4CuC9uq6Q38.Bq2dI2..AAA.0.0.Bq2hak.AWcy-FUNnYNpYTkn57l5Bnwm-_Y; wl_cbv=v2%3Bclient_version%3A3331%3Btimestamp%3A1792677540; fbl_st=101415200%3BT%3A29877959",
+  "admins": [
+    "1000xxxxxxxxxx"
+  ],
+  "log_message_content": true,
+  "debug_errors": true,
+  "version": "0.0.1"
+}
